@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMORA</title>
+<meta name="description" content="LUMORA is a small digital studio in Japan. Choose your language. / 日本の小さなデジタルスタジオ、LUMORA。言語を選んでください。">
+<style>* { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", "Hiragino Sans", sans-serif; margin: 0; color: #223; background: #faf9f6; line-height: 1.65; }
+  .hero { background: linear-gradient(160deg, #1d2440 0%, #2c3a67 60%, #3d4f8a 100%); color: #fff; text-align: center; padding: 60px 20px 52px; }
+  .hero img { width: 104px; height: 104px; }
+  .hero h1 { font-size: 44px; letter-spacing: .35em; margin: 14px 0 4px; font-weight: 700; text-indent: .35em; }
+  .hero .tag { font-size: 17px; color: #cfd8f5; margin: 6px 0 2px; }
+  .hero .sub { font-size: 15px; color: #aebadd; max-width: 560px; margin: 10px auto 26px; }
+  .cta a { display: inline-block; margin: 4px 6px; padding: 10px 20px; border-radius: 999px; background: #f2b04e; color: #23203a; font-weight: 700; text-decoration: none; font-size: 15px; }
+  .cta a.ghost { background: transparent; color: #fff; border: 1px solid #8fa1d8; font-weight: 400; }
+  main { max-width: 920px; margin: 0 auto; padding: 10px 20px 20px; }
+  section { margin: 42px 0 0; }
+  h2 { font-size: 22px; color: #2c3a67; border-bottom: 3px solid #f2b04e; padding-bottom: 6px; margin: 0 0 16px; }
+  .news { background: #fff; border: 1px solid #e4e1d8; border-radius: 12px; padding: 6px 20px; }
+  .news li { margin: 10px 0; }
+  .news .date { color: #b07f22; font-weight: 700; font-size: 13px; margin-right: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(258px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid #e4e1d8; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .cover { background: #f0eee7; height: 240px; display: flex; align-items: center; justify-content: center; padding: 14px; }
+  .cover img { max-height: 100%; max-width: 100%; box-shadow: 0 4px 14px rgba(30,30,60,.25); border-radius: 2px; }
+  .body { padding: 16px 20px 20px; display: flex; flex-direction: column; flex: 1; }
+  .card h3 { margin: 0 0 10px; font-size: 17px; }
+  dl { margin: 0 0 10px; font-size: 13.5px; }
+  dt { float: left; clear: left; width: 52px; color: #b07f22; font-weight: 700; font-size: 12px; letter-spacing: .08em; padding-top: 2px; }
+  dd { margin: 0 0 6px 60px; color: #445; }
+  .card p { margin: 0 0 14px; font-size: 14.5px; flex: 1; }
+  .badge { display: inline-block; background: #2c3a67; color: #fff; font-size: 11.5px; font-weight: 700; border-radius: 999px; padding: 2px 10px; margin-bottom: 8px; align-self: flex-start; }
+  .links a { display: inline-block; margin: 2px 6px 2px 0; padding: 6px 14px; border: 1px solid #99a; border-radius: 999px; color: #334; text-decoration: none; font-size: 13.5px; }
+  .links a:hover { background: #2c3a67; color: #fff; border-color: #2c3a67; }
+  .free { color: #282; font-weight: bold; }
+  .tile { height: 240px; background: linear-gradient(140deg, #31457f, #5a76b8); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; }
+  .tile .big { font-size: 21px; font-weight: 700; line-height: 1.5; }
+  .tile .small { font-size: 13px; color: #cfd8f5; margin-top: 6px; }
+  .about p { font-size: 15.5px; }
+  .samples { background: #fff8e6; border-bottom: 1px solid #f0dfae; text-align: center; padding: 12px 20px; font-size: 14.5px; }
+  .samples a { color: #2c3a67; font-weight: 700; margin: 0 8px; }
+  .faq h3 { font-size: 16px; margin: 20px 0 4px; color: #2c3a67; }
+  .faq p { margin: 0 0 6px; font-size: 14.5px; }
+  footer { text-align: center; color: #889; padding: 44px 20px 54px; font-size: 14px; }
+  footer a { color: #556; margin: 0 8px; }</style>
+</head>
+<body>
+<div class="hero">
+  <img src="data:image/jpeg;base64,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" alt="LUMORA logo">
+  <h1>LUMORA</h1>
+  <p class="tag">日本の小さなデジタルスタジオ。</p>
+  <p class="sub">言語を選んでください。 / Choose your language.</p>
+  <div class="cta">
+    <a href="./ja/">日本語</a>
+    <a href="./" class="ghost">English</a>
+  </div>
+  <p class="sub">日本語：LINEスタンプ、伴走ファイル、note / English: large-print books, travel guides, printable games</p>
+</div>
+<footer>
+  <p>© LUMORA</p>
+</footer>
+</body>
+</html>
